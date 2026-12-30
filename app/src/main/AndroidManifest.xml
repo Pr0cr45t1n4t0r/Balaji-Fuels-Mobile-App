@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:usesCleartextTraffic="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <activity android:name=".LoginActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".HomeActivity" android:exported="false" />
+        <activity android:name=".EntryActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ReportsActivity" android:exported="false" />
+        <activity android:name=".RateQuoteActivity" android:exported="false" />
+        <activity android:name=".QuotesActivity" android:exported="false" />
+        <activity android:name=".QuoteEditActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+
+        <provider
+            android:name=".PdfProvider"
+            android:authorities="com.gasmanager.app.files"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>
